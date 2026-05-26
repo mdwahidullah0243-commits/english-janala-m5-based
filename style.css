@@ -1,0 +1,33 @@
+* {
+    font-family: "Poppins", sans-serif;
+}
+
+.font-siliguri {
+    font-family: "Hind Siliguri", sans-serif;
+}
+
+.font-tiro-bangla {
+    font-family: "Tiro Bangla", serif;
+}
+.font-inter {
+    font-family: "Inter", sans-serif;
+}
+
+#name-input {
+    display: block;
+    border: 1px solid rgba(128, 128, 128, 0.521);
+    border-radius: 8px;
+    width: 300px;
+    padding-block: 8px;
+    font-size: 18px;
+    padding-left: 12px;
+}
+
+#password-input {
+    display: block;
+    border: 1px solid rgba(128, 128, 128, 0.521);
+    border-radius: 8px;
+    width: 300px;
+    padding-block: 8px;
+    padding-left: 12px;
+}
